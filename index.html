@@ -1,0 +1,51 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Sebuah undangan kecil"><meta property="og:description" content="Sebuah scrapbook digital."><meta name="theme-color" content="#722f37"><title>23 Chapters of Love</title><link rel="icon" href="assets/icons/heart.svg"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"></head><body>
+<div id="loading"><b>♥</b>Preparing something special for you...<i></i></div>
+<header><a class="brand" href="#top">Chapters <em>of Love</em></a><span id="by"></span></header>
+<main id="top"><section class="invite" id="invite">
+  <div class="cover"><button id="open">Ketuk pitanya</button></div>
+  <button class="package" aria-label="Lepaskan pita pada amplop">
+    <img src="assets/images/favorite-person.jpeg" alt="Foto Desti"><span class="flap"></span><span class="seal">♥</span>
+    <svg class="ribbon" viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="satin" x2=".2" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#803750"/><stop offset=".42" stop-color="#eab2c0"/><stop offset=".65" stop-color="#c87690"/><stop offset="1" stop-color="#81394f"/></linearGradient></defs>
+      <g fill="url(#satin)" stroke="#99465f" stroke-width="1">
+        <path class="tie-left" d="M0 42L150 48v12L0 57Z M150 51Q78-12 83 30Q85 61 150 57Z M148 54Q132 78 98 87l12 1-1 12q31-17 43-45Z"/>
+        <path class="tie-right" d="M300 42L150 48v12l150-3Z M150 51q72-63 67-21q-2 31-67 27Z M152 54q16 24 50 33l-12 1 1 12q-31-17-43-45Z"/>
+        <rect class="knot" x="143" y="45" width="15" height="16" rx="5"/>
+      </g>
+    </svg>
+  </button></section>
+<div id="book" hidden><nav><label>Bab <select id="chapters"></select></label><span id="heartCount"></span><a href="#birthday" aria-label="Kembali ke atas">↑</a></nav><div id="progress"></div>
+<section id="birthday"><div class="hero"><div><small id="age"></small><h2 id="greeting"></h2><h3 id="heroName"></h3><p id="salute"></p><p id="intro"></p><time id="date"></time></div><figure><img id="portrait" alt="Ilustrasi buket mawar"><figcaption>My favorite person ♡</figcaption></figure></div></section>
+<section id="wishes"><h2>Birthday Wishes</h2><div class="grid" id="wishList"></div></section>
+<section id="memories"><h2>Our Beautiful Memories</h2><button id="layout">Lihat sebagai album geser</button><div class="gallery" id="photos"></div></section>
+<section id="reasons"><h2 id="reasonTitle"></h2><p id="opened" role="status"></p><div class="tiles" id="tiles"></div></section>
+<section id="cake"><h2>Close your eyes and make a wish!</h2><p>Pejamkan matamu sebentar, ucapkan doa terbaikmu, lalu tiup lilinnya.</p><div class="cake"><div id="candles"></div>♡</div><button id="blow">Tiup Lilinnya</button><p id="wishResult" role="status"></p></section>
+<section id="story"><h2>Our Story</h2><div id="timeline"></div></section>
+<section id="when"><h2>Open When You Need Me</h2><div id="letters" class="grid"></div></section>
+<section id="letter"><h2>A Letter From My Heart</h2><button id="readLetter">Buka surat ♡</button><button id="skip" hidden>Baca langsung</button><article id="paper" hidden></article></section>
+<section id="film"><h2>Special Video</h2><video controls playsinline preload="metadata" hidden></video><p id="filmNote">Bingkai ini menunggu film kecil tentang kita. ♡</p></section>
+<section id="hunt"><h2>Find the Hidden Hearts</h2><p>Sentuh 23 hati kecil yang terselip di halaman-halaman ini.</p><p id="prize" role="status"></p></section>
+<section id="final" aria-labelledby="lastWish">
+  <div class="night-letter">
+    <svg class="constellation" viewBox="0 0 240 100" aria-hidden="true">
+      <path class="orbit" d="M8 80 Q70 12 122 49 T231 18"/>
+      <path class="star-thread" d="M120 82 L81 50 84 30 102 23 120 39 139 23 157 31 159 50 Z"/>
+      <g fill="currentColor"><circle cx="120" cy="82" r="3"/><circle cx="81" cy="50" r="2"/><circle cx="84" cy="30" r="2"/><circle cx="102" cy="23" r="3"/><circle cx="120" cy="39" r="2"/><circle cx="139" cy="23" r="3"/><circle cx="157" cy="31" r="2"/><circle cx="159" cy="50" r="2"/></g>
+    </svg>
+    <div id="closing"></div>
+    <p id="dedication"></p>
+    <button id="hug">Peluk Virtual ♡</button>
+    <div class="last-links"><button id="reread">Baca Surat Lagi</button><button id="again">Ulangi Kejutannya</button></div>
+  </div>
+</section></div></main>
+<aside id="player" hidden><button id="play" aria-label="Putar atau jeda musik">♫</button><span id="status"></span><input id="volume" type="range" min="0" max="1" step=".05" value=".45" aria-label="Volume musik"></aside>
+<dialog id="ending" aria-labelledby="endTitle">
+  <div class="cuddle">
+    <span><img src="assets/images/peluk-1.png" alt="Foto pertama dalam peluk virtual"></span>
+    <b aria-hidden="true">💕</b>
+    <span><img src="assets/images/peluk-2.png" alt="Foto kedua dalam peluk virtual"></span>
+  </div>
+  <h2 id="endTitle">Satu peluk untukmu.</h2><p>Sending you the warmest hug, sayanggg!</p><p id="endSign"></p><button id="finishBook">Tutup buku ♡</button> <button id="stay">Baca sebentar lagi</button>
+</dialog>
+<dialog id="lightbox"><button id="closePhoto">Tutup ×</button><figure><img id="large" alt=""><figcaption id="caption"></figcaption></figure><button id="prev" aria-label="Foto sebelumnya">←</button> <button id="next" aria-label="Foto berikutnya">→</button></dialog>
+<script src="js/config.js"></script><script src="js/main.js"></script><script src="js/gallery.js"></script><script src="js/music.js"></script><script src="js/animations.js"></script><script src="js/birthday-cake.js"></script><script src="js/mini-game.js"></script></body></html>

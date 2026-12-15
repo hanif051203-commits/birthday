@@ -1,0 +1,25 @@
+@keyframes pulse{50%{scale:1.16}}@keyframes fill{from{transform:scaleX(0)}}@keyframes unveil{from{opacity:0;translate:0 12px}}@keyframes flicker{50%{opacity:.65}}#loading b,.playing{animation:pulse 1s infinite}#loading i{animation:fill .8s;transform-origin:left}.candle:before{animation:flicker .7s infinite alternate}.visible,details[open] p{animation:unveil .65s both}.particle{position:fixed;pointer-events:none;z-index:10;color:#d88ca0}.package.open img{translate:0 -20%;transition:translate .4s}#final{background-image:radial-gradient(1px 1px at 20px 20px,#fff 95%,transparent),radial-gradient(ellipse at top,#583847,#231c32);background-size:83px 91px,cover}@media(prefers-reduced-motion:reduce){*,*:before{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes drift{to{transform:translate(22px,45px) rotate(42deg)}}
+.foundHeart{position:absolute;left:var(--side);top:var(--height);padding:.2rem}.playing{animation:spin 5s linear infinite!important;background:repeating-radial-gradient(#633345 0 2px,#392331 3px 4px);border-radius:50%}
+.invite:before,.invite:after{content:'❀';pointer-events:none;position:absolute;color:#b76e7970;font-size:2rem;top:8%;left:45%;animation:drift 6s ease-in-out infinite alternate}.invite:after{top:74%;left:83%;font-size:1.4rem;animation-delay:-3s}
+#final:after{content:'❀  ✧  ❀';color:#d88ca0;display:block;margin-top:1rem}
+#player #play{animation:none!important}
+#play.playing::before{content:'♪';display:inline-block;animation:spin 5s linear infinite}
+@media(prefers-reduced-motion:reduce){#play.playing::before{animation:none}}
+@keyframes flameDance{0%,100%{transform:translateY(-100%) rotate(-12deg) scale(.94,1.05)}45%{transform:translateY(-100%) rotate(14deg) scale(1.08,.88)}72%{transform:translateY(-100%) rotate(-4deg) scale(.88,1.13)}}
+#candles .candle:before{width:7px;height:14px;transform-origin:50% 100%;background:radial-gradient(ellipse at bottom,#fff9c3 16%,#ffce5d 50%,#f39b55);animation:flameDance .74s ease-in-out infinite}
+#candles .candle:nth-child(3n):before{animation-delay:-.42s;animation-duration:.93s}
+#candles .candle:nth-child(even):before{animation-delay:-.23s;animation-direction:reverse}
+.fire-spark{position:fixed;pointer-events:none;width:4px;height:4px;border-radius:100%;background:currentColor;box-shadow:0 0 8px currentColor;z-index:11}
+#ending{padding:clamp(22px,5vw,48px);border-radius:24px;overflow:visible;box-shadow:0 20px 80px #42223855;background:linear-gradient(145deg,#fff9f5,#f8dde5)}
+#ending button{margin:.25rem}#ending h2{font-size:clamp(2rem,5vw,3rem)}#ending::backdrop{background:#38212ad9}
+.cuddle{display:flex;justify-content:center;align-items:center;height:100px;font-size:3.3rem}.cuddle b{font-size:1.3rem;animation:pulse .85s infinite}
+@keyframes snuggle{from{transform:translateX(var(--apart)) rotate(var(--tilt))}70%{transform:translateX(var(--near)) rotate(0)}to{transform:translateX(var(--near)) rotate(var(--tilt))}}
+.cuddle span{--apart:-20px;--near:12px;--tilt:8deg;animation:snuggle 1.4s ease-in-out both}.cuddle span:last-child{--apart:20px;--near:-12px;--tilt:-8deg}
+@media(prefers-reduced-motion:reduce){#candles .candle:before{animation:none;transform:translateY(-100%)}.cuddle *{animation:none!important}}
+.package .ribbon{position:absolute;left:0;top:31%;width:100%;height:48%;pointer-events:none;overflow:visible}
+.package:not(.untied) .seal{visibility:hidden}
+.ribbon path,.ribbon .knot{transition:transform .55s ease-in,opacity .5s ease-in}
+.untied .tie-left{transform:translate(-20%,-7%);opacity:0}
+.untied .tie-right{transform:translate(20%,-7%);opacity:0}
+.untied .knot{opacity:0}
